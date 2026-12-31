@@ -5,7 +5,7 @@ seo_title: "Streaming.Center 3.35.0 — User roles and track analysis"
 description: "Streaming.Center 3.35.0 adds user roles, royalty reports for eight more countries, new music filters and a critical security fix for Icecast-KH."
 ---
 
-With Streaming.Center 3.35.0, you can give your team access to the broadcaster panel without sharing your password.
+With Streaming.Center 3.35.0, you can give your team access to the broadcaster panel without sharing your admin password.
 
 - Our Icecast-KH 2.4.0-kh23 build includes a critical security fix.
 - Give radio team members individual logins and assign roles to control what they can view or edit in the broadcaster panel.
