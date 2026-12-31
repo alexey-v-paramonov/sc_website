@@ -1,4 +1,5 @@
 <meta charset="utf-8">
+{{ if .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ if .Params.Seo_Title }}{{.Params.Seo_Title}}{{ else }}{{ printf "%s | %s" .Title site.Title }}{{ end }}{{ end }}</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">

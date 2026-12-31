@@ -7,7 +7,7 @@ description: "Streaming.Center 3.35.0 adds user roles, royalty reports for eight
 
 With Streaming.Center 3.35.0, you can give your team access to the broadcaster panel without sharing your admin password.
 
-- Our Icecast-KH 2.4.0-kh23 build includes a critical security fix.
+- [Our Icecast-KH 2.4.0-kh23 build includes a critical security fix.]({{< relref "/icecast-kh-security-update.md" >}})
 - Give radio team members individual logins and assign roles to control what they can view or edit in the broadcaster panel.
 - Added royalty reports for eight more countries.
 - DSP analysis now detects BPM, musical key, energy and fade-outs on new and changed tracks.
